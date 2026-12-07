@@ -2,7 +2,7 @@
   "name": "pyprctl",
   "package": "pyprctl",
   "version": "1.0.0",
-  "title": "مكتبة pyprctl — مكتبة pyprctl للغة APL للغة APL",
+  "title": "مكتبة pyprctl للغة APL",
   "description": "مكتبة pyprctl للغة APL. كلمات عربية للغة APL تلف حزمة pyprctl.",
   "entry": "pyprctl_funcs.py",
   "license": "PSF-2.0",
